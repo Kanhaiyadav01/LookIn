@@ -26,6 +26,7 @@ import { SidebarLandscape } from './components/SidebarLandscape'
 import { useStore, exportBackup, useClock } from './store'
 import { fresh, iso, shift } from './lib/model'
 import Landing from './pages/Landing'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 const Workspace = lazy(() => import('./pages/Workspace'))
 const dailyLinks = [
   ['dashboard', 'Overview', LayoutDashboard],
@@ -241,6 +242,7 @@ export default function App() {
           }
         />
       </Routes>
+      <SpeedInsights />
     </>
   )
 }
