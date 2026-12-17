@@ -411,17 +411,23 @@ export function Heatmap({
         <div className="legend">
           {!demo && (
             <>
-              <i data-level="off" />
-              Rest
-              <i data-level="future" />
-              Future
+              <span>
+                <i data-level="off" />
+                Rest
+              </span>
+              <span>
+                <i data-level="future" />
+                Future
+              </span>
             </>
           )}
-          Less
-          {[0, 1, 2, 3, 4].map((n) => (
-            <i key={n} data-level={n} />
-          ))}
-          More
+          <span className="legend-scale">
+            Less
+            {[0, 1, 2, 3, 4].map((n) => (
+              <i key={n} data-level={n} />
+            ))}
+            More
+          </span>
         </div>
       </div>
     </Panel>

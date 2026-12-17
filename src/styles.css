@@ -62,6 +62,10 @@
   box-sizing: border-box;
   min-width: 0;
 }
+html,
+body {
+  overflow-x: clip;
+}
 h1,
 h2,
 h3,
@@ -704,6 +708,13 @@ th {
   color: var(--ink);
   font-weight: 640;
 }
+thead th:not(:first-child) {
+  white-space: nowrap;
+}
+table:not(.tracker) th:not(:first-child),
+table:not(.tracker) td:not(:first-child) {
+  min-width: 84px;
+}
 th:first-child {
   text-align: left;
   position: sticky;
@@ -713,6 +724,7 @@ th:first-child {
   min-width: 126px;
   max-width: 200px;
   overflow-wrap: anywhere;
+  box-shadow: 1px 0 0 var(--border);
 }
 .current {
   background: color-mix(in srgb, var(--sky) 45%, var(--panel));
@@ -781,7 +793,7 @@ button.cell:hover:not(:disabled) {
   grid-template-rows: repeat(7, auto);
   grid-auto-flow: column;
   gap: 4px;
-  padding: 29px 5px 6px;
+  padding: 29px 10px 6px;
   width: 100%;
 }
 .square {
@@ -834,6 +846,12 @@ button[data-level]:hover {
   outline: 2px solid var(--focus);
 }
 .heat-footer .legend {
+  gap: 10px;
+  row-gap: 6px;
+}
+.legend-scale {
+  display: inline-flex;
+  align-items: center;
   gap: 4px;
 }
 .legend i[data-level] {
@@ -1012,6 +1030,21 @@ textarea::placeholder {
   }
   .side-group {
     gap: 2px;
+  }
+  .modal {
+    padding: 18px 22px;
+    gap: 12px;
+  }
+  .modal .fields {
+    gap: 10px;
+  }
+  .modal .icon-list,
+  .modal .days {
+    margin: 4px 0;
+  }
+  .modal .icon-list button,
+  .modal .days button {
+    min-height: 36px;
   }
 }
 @media (max-height: 712px) {
