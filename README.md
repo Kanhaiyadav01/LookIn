@@ -1,4 +1,5 @@
 # LockIn
+![Uploading image.png…]()
 
 A personal habit tracker with a local calendar, daily and weekly journals, interactive reports, and portable backups. The illustration, icons and fonts ship with the site. No account, external database or API key is needed.
 
